@@ -1,0 +1,15 @@
+# External Pages Extended Plugin
+
+## Change Log
+
+### 3.1
+
+Upgrade for Elgg 3.3.x compatibility, removed depracated code.
+
+### 3.0
+
+Revised version for Elgg 3.x compatibility
+
+### 1.0
+
+Initial release (by Team Webgalli)
