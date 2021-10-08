@@ -2,6 +2,10 @@
 
 ## Change Log
 
+### 3.2
+
+Remove obsolete files
+
 ### 3.1
 
 Upgrade for Elgg 3.3.x compatibility, removed depracated code.
