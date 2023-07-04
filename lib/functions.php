@@ -1,7 +1,7 @@
 <?php
 /**
- * Elgg Multilingual Content
- * @package multilingual
+ * Site Pages Extended
+ * @package externalpages_extended 
  */
 
 /**

@@ -1,5 +1,8 @@
 <?php
 /**
+ * Site Pages Extended
+ * @package externalpages_extended 
+ *
  * Elgg external pages: create or update
  */
 
@@ -17,7 +20,7 @@ if ($guid) {
 } else {
 	// create
 	$expages = new ElggObject();
-	$expages->subtype = $type;
+	$expages->setSubtype($type);
 }
 
 $expages->owner_guid = elgg_get_logged_in_user_guid();

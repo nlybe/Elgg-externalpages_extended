@@ -1,19 +1,10 @@
 <?php
 /**
- * Elgg Multilingual Content
- * @package multilingual
+ * Site Pages Extended
+ * @package externalpages_extended 
  *
  * All hooks are here
  */
-
-// /**
-//  * Extend the public pages range
-//  *
-//  */
-// function expages_extended_public($hook, $handler, $return, $params){
-// 	$pages = expages_extended_pages();
-// 	return array_merge($pages, $return);
-// }
 
 /**
  * Adds menu items to the expages edit form

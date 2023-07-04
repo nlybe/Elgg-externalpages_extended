@@ -1,5 +1,10 @@
-<?php 
+<?php
+/**
+ * Site Pages Extended
+ * @package externalpages_extended 
+ */
 
+ 
 if (!isset($vars['entity']->pages)) {
 	$vars['entity']->pages = 'about,terms,privacy';
 }

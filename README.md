@@ -1,6 +1,6 @@
 # Elgg - External Pages Extended
 
-This is an revised version of [External pages Extended](https://github.com/teamwebgalli/Elgg-externalpages_extended) plugin for Elgg 3.3.x compatibility.
+This is an revised version of [External pages Extended](https://github.com/teamwebgalli/Elgg-externalpages_extended) plugin for Elgg 4.3.x compatibility.
 
 ## Author Information
 
