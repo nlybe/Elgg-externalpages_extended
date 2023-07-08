@@ -1,5 +1,7 @@
 # Elgg - External Pages Extended
 
+![Elgg 4.3](https://img.shields.io/badge/Elgg-4.3-orange.svg?style=flat-square)
+
 This is an revised version of [External pages Extended](https://github.com/teamwebgalli/Elgg-externalpages_extended) plugin for Elgg 4.3.x compatibility.
 
 ## Author Information
