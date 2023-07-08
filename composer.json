@@ -1,6 +1,6 @@
 {
     "name": "nlybe/externalpages_extended",
-    "description": "Allow site admin to create simple web pages for any contents. Updated version for Elgg 3.x compatibility.",
+    "description": "Allow site admin to create simple web pages for any contents",
     "type": "elgg-plugin",
     "keywords": [
         "elgg", 
