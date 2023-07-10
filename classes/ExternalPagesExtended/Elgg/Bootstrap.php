@@ -36,10 +36,6 @@ class Bootstrap extends DefaultPluginBootstrap {
 				],
 				'walled' => false,
 			]);
-	
-			if (!is_registered_entity_type('object', $page)) {
-				elgg_register_entity_type('object', $page);
-			}
 		}
 		
 		elgg_unregister_plugin_hook_handler('register', 'menu:expages', 'expages_menu_register_hook');

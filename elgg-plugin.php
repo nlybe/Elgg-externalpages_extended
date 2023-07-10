@@ -6,13 +6,13 @@
 
 use ExternalPagesExtended\Elgg\Bootstrap;
 
-require_once(dirname(__FILE__) . '/lib/hooks.php');
+require_once(dirname(__FILE__) . '/lib/events.php');
 require_once(dirname(__FILE__) . '/lib/functions.php'); 
 
-return [
+$return = [
     'plugin' => [
         'name' => 'Site Pages Extended',
-		'version' => '4.3',
+		'version' => '5.4',
 		'dependencies' => [
 			'externalpages' => [
 				'position' => 'after',
@@ -31,3 +31,16 @@ return [
     ],
 	'upgrades' => [],
 ];
+
+$external_pages = expages_extended_pages();
+foreach($external_pages as $page) {
+	$return['entities'][] = [
+		'type' => 'object',
+		'subtype' => $page,
+		'capabilities' => [
+			'commentable' => false,
+		],
+	];
+}
+
+return $return;

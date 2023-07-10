@@ -9,15 +9,13 @@
 /**
  * Adds menu items to the expages edit form
  *
- * @param \Elgg\Hook $hook 'register', 'menu:expages'
+ * @param \Elgg\Event $event 'register', 'menu:expages'
  *
  * @return array
  */
-// function expages_extended_menu_register_hook($hook, $type, $return, $params) {
-function expages_extended_menu_register_hook(\Elgg\Hook $hook) {    
-	// $type = elgg_extract('type', $params);
-    $type = $hook->getParam('type');
-	$return = $hook->getValue();
+function expages_extended_menu_register_hook(\Elgg\Event $event) {    
+	$type = $event->getParam('type');
+	$return = $event->getValue();
 		
 	$pages = expages_extended_pages();
 	foreach ($pages as $page) {

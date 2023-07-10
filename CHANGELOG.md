@@ -1,6 +1,10 @@
 # External Pages Extended Plugin - Change Log
 
-## 4.3
+## 5.4 (July 2023)
+
+- Upgraded for Elgg 5.x compatibility
+
+## 4.3 (July 2023)
 
 Upgrade for Elgg 4.3.x compatibility, removed depracated code.
 

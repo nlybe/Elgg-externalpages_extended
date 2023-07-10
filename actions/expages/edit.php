@@ -8,8 +8,12 @@
 
 // Get input data and don't filter the content
 $contents = get_input('expagescontent', '', false);
-$type = get_input('content_type');
-$guid = get_input('guid');
+$subtype = get_input('content_type');
+$guid = (int) get_input('guid');
+
+if (empty($contents) || empty($subtype)) {
+	return elgg_error_response(elgg_echo('error:missing_data'));
+}
 
 if ($guid) {
 	// update
@@ -19,13 +23,13 @@ if ($guid) {
 	}
 } else {
 	// create
-	$expages = new ElggObject();
-	$expages->setSubtype($type);
+	$expages = new \ElggObject();
+	$expages->setSubtype($subtype);
 }
 
 $expages->owner_guid = elgg_get_logged_in_user_guid();
 $expages->access_id = ACCESS_PUBLIC;
-$expages->title = $type;
+$expages->title = $subtype;
 $expages->description = $contents;
 // Flag this content as an external page
 $expages->external_page = true;
@@ -33,4 +37,10 @@ if (!$expages->save()) {
 	return elgg_error_response(elgg_echo('expages:error'));
 }
 
-return elgg_ok_response('', elgg_echo('expages:posted'), REFERER);
+if (get_input('header_remove')) {
+	$expages->deleteIcon('header');
+} else {
+	$expages->saveIconFromUploadedFile('header', 'header');
+}
+
+return elgg_ok_response('', elgg_echo('expages:posted'));
