@@ -5,14 +5,10 @@
  */
 
  
-if (!isset($vars['entity']->pages)) {
-	$vars['entity']->pages = 'about,terms,privacy';
-}
-
 echo elgg_view_field([
     '#type' => 'text',
 	'name' => 'params[pages]',
-	'value' => $vars['entity']->pages,
+	'value' => $vars['entity']->pages ?: 'about,terms,privacy',
 	'#label' => elgg_echo('expages:extendedpages'),
 ]);
 

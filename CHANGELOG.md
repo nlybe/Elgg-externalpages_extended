@@ -1,5 +1,12 @@
 # External Pages Extended Plugin - Change Log
 
+## 6.0 (December 2026)
+
+- Upgraded for Elgg 6.x compatibility
+- Security: only admins can use the `expages/edit` action, and it only updates external pages
+- Fixed: with several additional pages, only the last one had a URL
+- Additional pages use their own entity class
+
 ## 5.4 (July 2023)
 
 - Upgraded for Elgg 5.x compatibility

@@ -23,6 +23,6 @@
         "installer-name": "externalpages_extended"
     },
 	"conflict": {
-		"elgg/elgg": "<5.0"
+		"elgg/elgg": "<6.0"
 	}
 }
