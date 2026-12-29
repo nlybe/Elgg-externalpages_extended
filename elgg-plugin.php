@@ -12,7 +12,7 @@ require_once(dirname(__FILE__) . '/lib/functions.php');
 $return = [
 	'plugin' => [
 		'name' => 'Site Pages Extended',
-		'version' => '6.0',
+		'version' => '6.5',
 		'dependencies' => [
 			'externalpages' => [
 				'position' => 'after',

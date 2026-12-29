@@ -1,6 +1,6 @@
 # External Pages Extended Plugin - Change Log
 
-## 6.0 (December 2026)
+## 6.5 (December 2026)
 
 - Upgraded for Elgg 6.x compatibility
 - Security: only admins can use the `expages/edit` action, and it only updates external pages
