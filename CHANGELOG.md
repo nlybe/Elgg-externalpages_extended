@@ -1,5 +1,12 @@
 # External Pages Extended Plugin - Change Log
 
+## 7.6 (Dec 2026)
+
+- Upgraded for Elgg 7.x compatibility (requires PHP 8.3); Elgg 6.x is no longer supported
+- Additional pages use the external pages of Elgg 7 and its own edit form and action
+- An upgrade converts the existing additional pages; run the Elgg upgrades after deploying
+- Site language overrides with `expages:*` keys have to be renamed to `external_pages:*`
+
 ## 6.5 (December 2026)
 
 - Upgraded for Elgg 6.x compatibility
